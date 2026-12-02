@@ -23,7 +23,7 @@ Built with **Spring Boot**, **PostgreSQL**, **Redis** and **React**, and runs wi
 | Cache | Redis 7 |
 | Frontend | React (Vite), React Router, Axios, Recharts |
 | Serving | nginx (serves the React build and proxies `/api` and `/r` to the backend) |
-| Tooling | Docker Compose, GitHub Actions |
+| Tooling | Docker Compose |
 
 
 ## Architecture
